@@ -1,0 +1,5 @@
+# Local build overrides for the SWOCTS fork of OPNsense.
+# This file is tracked in the fork even though upstream .gitignore excludes it.
+
+# Build every source repository from the RobChaykoski forks instead of upstream.
+GITBASE?=	https://github.com/RobChaykoski
