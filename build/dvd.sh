@@ -39,7 +39,7 @@ fi
 check_image ${SELF} ${@}
 
 DVDIMG="${IMAGESDIR}/${PRODUCT_RELEASE}-dvd-${PRODUCT_ARCH}.iso"
-DVDLABEL=$(echo "${PRODUCT_NAME}_Install" | tr '[:lower:]' '[:upper:]')
+DVDLABEL=$(echo "${PRODUCT_BRAND}_Install" | tr '[:lower:]' '[:upper:]')
 
 sh ./clean.sh ${SELF}
 

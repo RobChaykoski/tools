@@ -42,7 +42,7 @@ fi
 
 NANOIMG="${IMAGESDIR}/${PRODUCT_RELEASE}-nano-${PRODUCT_ARCH}.img"
 NANOSIZE=$(echo ${NANOSIZE} | tr '[:upper:]' '[:lower:]')
-NANOLABEL="${PRODUCT_NAME}_Nano"
+NANOLABEL="${PRODUCT_BRAND}_Nano"
 
 sh ./clean.sh ${SELF}
 

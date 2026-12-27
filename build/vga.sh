@@ -34,7 +34,7 @@ SELF=vga
 check_image ${SELF} ${@}
 
 VGAIMG="${IMAGESDIR}/${PRODUCT_RELEASE}-vga-${PRODUCT_ARCH}.img"
-VGALABEL="${PRODUCT_NAME}_Install"
+VGALABEL="${PRODUCT_BRAND}_Install"
 
 sh ./clean.sh ${SELF}
 

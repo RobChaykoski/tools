@@ -35,7 +35,7 @@ SELF=serial
 check_image ${SELF} ${@}
 
 SERIALIMG="${IMAGESDIR}/${PRODUCT_RELEASE}-serial-${PRODUCT_ARCH}.img"
-SERIALLABEL="${PRODUCT_NAME}_Install"
+SERIALLABEL="${PRODUCT_BRAND}_Install"
 
 sh ./clean.sh ${SELF}
 

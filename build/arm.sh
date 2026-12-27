@@ -46,7 +46,7 @@ if [ -n "${1}" ]; then
 fi
 
 ARMIMG="${IMAGESDIR}/${PRODUCT_RELEASE}-arm-${PRODUCT_DEVICE}-${PRODUCT_ARCH}.img"
-ARMLABEL="${PRODUCT_NAME}_ARM"
+ARMLABEL="${PRODUCT_BRAND}_ARM"
 
 sh ./clean.sh ${SELF}
 

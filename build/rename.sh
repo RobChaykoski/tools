@@ -37,7 +37,7 @@ for ARG in ${@}; do
 		echo ">>> Renaming arm image: ${PRODUCT_VERSION}"
 		for FILE in $(find ${IMAGESDIR} -name \
 		    "*-arm-${PRODUCT_DEVICE}-${PRODUCT_ARCH}.*"); do
-		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_NAME}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-arm-${FILE##*-arm-}
+		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_BRAND}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-arm-${FILE##*-arm-}
 		done
 		;;
 	aux|distfiles|packages|pkgbase|tests)
@@ -69,7 +69,7 @@ for ARG in ${@}; do
 		echo ">>> Renaming dvd image: ${PRODUCT_VERSION}"
 		for FILE in $(find ${IMAGESDIR} -name \
 		    "*-dvd-${PRODUCT_ARCH}.*"); do
-		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_NAME}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-dvd-${FILE##*-}
+		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_BRAND}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-dvd-${FILE##*-}
 		done
 		;;
 	kernel)
@@ -97,7 +97,7 @@ for ARG in ${@}; do
 		echo ">>> Renaming nano image: ${PRODUCT_VERSION}"
 		for FILE in $(find ${IMAGESDIR} -name \
 		    "*-nano-${PRODUCT_ARCH}.*"); do
-		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_NAME}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-nano-${FILE##*-}
+		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_BRAND}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-nano-${FILE##*-}
 		done
 		;;
 	release)
@@ -108,21 +108,21 @@ for ARG in ${@}; do
 		echo ">>> Renaming serial image: ${PRODUCT_VERSION}"
 		for FILE in $(find ${IMAGESDIR} -name \
 		    "*-serial-${PRODUCT_ARCH}.*"); do
-		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_NAME}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-serial-${FILE##*-}
+		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_BRAND}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-serial-${FILE##*-}
 		done
 		;;
 	vga)
 		echo ">>> Renaming vga image: ${PRODUCT_VERSION}"
 		for FILE in $(find ${IMAGESDIR} -name \
 		    "*-vga-${PRODUCT_ARCH}.*"); do
-		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_NAME}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-vga-${FILE##*-}
+		    mv ${FILE} ${IMAGESDIR}/${PRODUCT_BRAND}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-vga-${FILE##*-}
 		done
 		;;
 	vm)
 		echo ">>> Renaming vm set: ${PRODUCT_VERSION}"
 		for FILE in $(find ${IMAGESDIR} -name \
 		    "*-vm-${PRODUCT_ARCH}.*"); do
-			mv ${FILE} ${IMAGESDIR}/${PRODUCT_NAME}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-vm-${FILE##*-}
+			mv ${FILE} ${IMAGESDIR}/${PRODUCT_BRAND}${PRODUCT_SUFFIX}-${PRODUCT_VERSION}-vm-${FILE##*-}
 		done
 		;;
 	esac

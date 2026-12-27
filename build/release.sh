@@ -55,7 +55,7 @@ echo "done"
 
 mkdir -p ${STAGEDIR}/${PRODUCT_SETTINGS}
 
-for IMAGE in $(find ${IMAGESDIR} -name "${PRODUCT_NAME}-*-${PRODUCT_ARCH}.*.bz2"); do
+for IMAGE in $(find ${IMAGESDIR} -name "${PRODUCT_BRAND}-*-${PRODUCT_ARCH}.*.bz2"); do
 	cp ${IMAGE} ${STAGEDIR}/${PRODUCT_SETTINGS}
 done
 
@@ -71,7 +71,7 @@ echo "done"
 
 sign_image ${STAGEDIR}/${PRODUCT_SETTINGS}/${CHECKSUM}
 
-for IMAGE in $(find ${IMAGESDIR} -name "${PRODUCT_NAME}-*-${PRODUCT_ARCH}.*.sig"); do
+for IMAGE in $(find ${IMAGESDIR} -name "${PRODUCT_BRAND}-*-${PRODUCT_ARCH}.*.sig"); do
 	cp ${IMAGE} ${STAGEDIR}/${PRODUCT_SETTINGS}
 done
 

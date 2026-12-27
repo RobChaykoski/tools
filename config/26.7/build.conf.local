@@ -3,3 +3,7 @@
 
 # Build every source repository from the RobChaykoski forks instead of upstream.
 GITBASE?=	https://github.com/RobChaykoski
+
+# SWOCTS image/release naming. NAME stays OPNsense so package names and
+# update channels remain compatible; BRAND only changes visible image labels.
+BRAND?=		SWOCTS
