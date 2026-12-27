@@ -7,3 +7,9 @@ GITBASE?=	https://github.com/RobChaykoski
 # SWOCTS image/release naming. NAME stays OPNsense so package names and
 # update channels remain compatible; BRAND only changes visible image labels.
 BRAND?=		SWOCTS
+
+# Custom SWOCTS plugins installed in the deployable image. Upstream plugins
+# (ntopng, Telegraf, CrowdSec, Wazuh agent, Suricata content, etc.) remain
+# available through the package workflow and are enabled in the platform
+# rollout; custom packages have no upstream repository so preinstall them.
+ADDITIONS?=	os-pangolin os-openid-connect
