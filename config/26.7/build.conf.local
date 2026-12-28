@@ -8,8 +8,11 @@ GITBASE?=	https://github.com/RobChaykoski
 # update channels remain compatible; BRAND only changes visible image labels.
 BRAND?=		SWOCTS
 
-# Custom SWOCTS plugins installed in the deployable image. Upstream plugins
-# (ntopng, Telegraf, CrowdSec, Wazuh agent, Suricata content, etc.) remain
-# available through the package workflow and are enabled in the platform
-# rollout; custom packages have no upstream repository so preinstall them.
-ADDITIONS?=	os-pangolin os-openid-connect
+# Baked-in SWOCTS community security stack: custom and upstream free/open-source
+# plugins preinstalled in the deployable image (no Zenarmor/Sunny Valley/Q-Feeds).
+# The plugin packages must be present in the plugins stage/package set.
+ADDITIONS?=	os-swocts-ngfw os-pangolin os-openid-connect os-crowdsec os-ntopng \
+		os-redis os-telegraf os-wazuh-agent os-maltrail os-lldpd os-vnstat \
+		os-smart os-chrony os-netdata os-dmidecode os-theme-vicuna \
+		os-theme-cicada os-intrusion-detection-content-et-open \
+		os-cpu-microcode-intel
